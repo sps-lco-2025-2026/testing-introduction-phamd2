@@ -1,6 +1,8 @@
-﻿namespace Geometry.Lib;
+﻿using Geometry.ShapeManagement;
 
-public class Square
+namespace Geometry.Lib;
+
+public class Square : IShape
 {
     readonly double _side;
 
